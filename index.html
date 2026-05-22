@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Truck Configurator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <h2>TruckConfig</h2>
+    </div>
+
+    <div class="header-right">
+      <button class="save-btn">Save</button>
+    </div>
+  </header>
+
+  <!-- STEPPER -->
+  <section class="stepper-container">
+    <div class="step active">
+      <div class="circle">1</div>
+      <p>Order Details</p>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="step">
+      <div class="circle">2</div>
+      <p>Options</p>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="step">
+      <div class="circle">3</div>
+      <p>Summary</p>
+    </div>
+  </section>
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <ul>
+        <li class="menu-item active" data-section="chassis">
+          Chassis
+        </li>
+
+        <li class="menu-item" data-section="tank">
+          Tank
+        </li>
+
+        <li class="menu-item" data-section="vacuum">
+          Vacuum Pump
+        </li>
+
+        <li class="menu-item" data-section="water">
+          Water Pump
+        </li>
+
+        <li class="menu-item" data-section="accessories">
+          Accessories
+        </li>
+
+        <li class="menu-item" data-section="summary">
+          Summary
+        </li>
+      </ul>
+    </aside>
+
+    <!-- CONTENT -->
+    <section class="content">
+
+      <!-- CHASSIS -->
+      <div class="section active-section" id="chassis">
+
+        <h2>Configure Chassis</h2>
+
+        <div class="cards">
+
+          <div class="option-card selected">
+            <h3>Supplier A</h3>
+            <p>Premium chassis supplier</p>
+          </div>
+
+          <div class="option-card">
+            <h3>Supplier B</h3>
+            <p>Affordable option</p>
+          </div>
+
+        </div>
+
+        <div class="form-group">
+          <label>OEM Model</label>
+          <select>
+            <option>Select Model</option>
+            <option>Model A</option>
+            <option>Model B</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Drive Type</label>
+          <select>
+            <option>4x2</option>
+            <option>6x4</option>
+            <option>8x4</option>
+          </select>
+        </div>
+
+      </div>
+
+      <!-- TANK -->
+      <div class="section" id="tank">
+        <h2>Tank Configuration</h2>
+
+        <div class="cards">
+          <div class="option-card">
+            <h3>Steel Tank</h3>
+          </div>
+
+          <div class="option-card">
+            <h3>Aluminum Tank</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- VACUUM -->
+      <div class="section" id="vacuum">
+        <h2>Vacuum Pump</h2>
+
+        <div class="cards">
+          <div class="option-card">
+            <h3>Vacuum Pump A</h3>
+          </div>
+
+          <div class="option-card">
+            <h3>Vacuum Pump B</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- WATER -->
+      <div class="section" id="water">
+        <h2>Water Pump</h2>
+
+        <div class="cards">
+          <div class="option-card">
+            <h3>Water Pump A</h3>
+          </div>
+
+          <div class="option-card">
+            <h3>Water Pump B</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACCESSORIES -->
+      <div class="section" id="accessories">
+        <h2>Accessories</h2>
+
+        <div class="cards">
+          <div class="option-card">
+            <h3>Safety Kit</h3>
+          </div>
+
+          <div class="option-card">
+            <h3>GPS Tracking</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUMMARY -->
+      <div class="section" id="summary">
+        <h2>Summary</h2>
+        <p>Your truck configuration summary will appear here.</p>
+      </div>
+
+      <!-- BUTTONS -->
+      <div class="navigation-buttons">
+        <button class="prev-btn">Previous</button>
+        <button class="next-btn">Next</button>
+      </div>
+
+    </section>
+
+    <!-- PREVIEW -->
+    <aside class="preview">
+
+      <div class="preview-card">
+
+        <h3>Vehicle Preview</h3>
+
+        <img
+          src="https://placehold.co/500x250/e8eefb/0d47a1?text=Truck+Preview"
+          alt="Truck Preview"
+        />
+
+        <div class="preview-info">
+          <p>✔️ Premium Chassis</p>
+          <p>✔️ Tank Installed</p>
+          <p>✔️ Smart Accessories</p>
+        </div>
+
+      </div>
+
+    </aside>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
